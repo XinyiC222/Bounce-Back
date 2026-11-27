@@ -68,6 +68,7 @@ func _get_or_make_restart_button() -> Button:
 # ---------- Start ----------
 
 func _start_game(solo: bool) -> void:
+	Inventory.solo_mode = solo
 	solo_mode = solo
 	if solo_mode:
 		players[0].player.action_prefix = ""
@@ -175,7 +176,11 @@ func _set_active(index: int) -> void:
 # ---------- UI ----------
 
 func _update_label() -> void:
+	var items := ", ".join(Inventory.items)
+	if solo_mode:
+		inv_label.text = "Items: " + items
+		return
 	var parts: Array[String] = []
 	for type in Inventory.coins:
 		parts.append("%s: %d" % [type, Inventory.coins[type]])
-	inv_label.text = "Coins: %s | Items: %s" % [", ".join(parts), ", ".join(Inventory.items)]
+	inv_label.text = "Coins: %s | Items: %s" % [", ".join(parts), items]

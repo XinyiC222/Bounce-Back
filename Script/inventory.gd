@@ -6,6 +6,7 @@ signal coins_changed
 var coins := {}   # e.g. {"gold": 3, "gem": 1}
 
 signal reset_requested
+var solo_mode := false
 
 var items: Array[String] = []
 

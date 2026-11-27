@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://qetig1kq3gdo"
-path="res://.godot/imported/Bounce Back.icon.png-525c3f37ccaadb608da4154db15e72eb.ctex"
+path="res://.godot/imported/Bounce Back.icon.png-40afd21676da9600dcd74bb7271726a3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Bounce Back.icon.png"
-dest_files=["res://.godot/imported/Bounce Back.icon.png-525c3f37ccaadb608da4154db15e72eb.ctex"]
+source_file="res://Others/Bounce Back.icon.png"
+dest_files=["res://.godot/imported/Bounce Back.icon.png-40afd21676da9600dcd74bb7271726a3.ctex"]
 
 [params]
 

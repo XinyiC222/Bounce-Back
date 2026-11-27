@@ -6,12 +6,19 @@ extends Node2D
 
 
 func _ready() -> void:
+	add_to_group("coin_manager")
 	for coin in get_children():
 		if coin is AnimatedSprite2D:
 			coin.play()   # plays whichever animation is set on that coin
 
 
 func _physics_process(_delta: float) -> void:
+	# Solo mode: coins are hidden and can't be collected
+	if Inventory.solo_mode:
+		hide()
+		return
+	show()
+
 	var players := get_tree().get_nodes_in_group("player")
 	for coin in get_children():
 		if not coin is AnimatedSprite2D or coin.is_queued_for_deletion():

@@ -14,7 +14,7 @@
 [ext_resource type="Script" uid="uid://babwyw1mayp8u" path="res://Scenes/horse.gd" id="10_0pcbe"]
 [ext_resource type="Texture2D" uid="uid://jeg3aka4vvgg" path="res://Sprites/rope 2.png" id="10_hgpy0"]
 [ext_resource type="Script" uid="uid://bjxikci3r6p4e" path="res://Script/coin_manager.gd" id="11_7yui6"]
-[ext_resource type="SpriteFrames" uid="uid://bo0365j7dg08w" path="res://coins.tres" id="13_c5t2i"]
+[ext_resource type="SpriteFrames" uid="uid://bo0365j7dg08w" path="res://Others/coins.tres" id="13_c5t2i"]
 [ext_resource type="Texture2D" uid="uid://cnt17q7vwg7vl" path="res://Sprites/boots.png" id="13_e0ngr"]
 [ext_resource type="Texture2D" uid="uid://0pl207iaouyv" path="res://Sprites/sword-export.png" id="13_no8kt"]
 [ext_resource type="PackedScene" uid="uid://5rfhlnscju8o" path="res://Scenes/spikes.tscn" id="14_e0ngr"]
@@ -152,7 +152,6 @@ jump_buffer_time = 0.1
 hold_repeat_delay = 0.25
 ability_item = "shield"
 grapple_speed = 1200.0
-spike_immune = false
 
 [node name="Player2" parent="." unique_id=370637430 instance=ExtResource("2_go701")]
 position = Vector2(84, -114)
@@ -173,7 +172,6 @@ jump_buffer_time = 0.1
 hold_repeat_delay = 0.25
 ability_item = "lasso"
 grapple_speed = 1200.0
-spike_immune = false
 
 [node name="floor" type="StaticBody2D" parent="." unique_id=1310243926]
 
